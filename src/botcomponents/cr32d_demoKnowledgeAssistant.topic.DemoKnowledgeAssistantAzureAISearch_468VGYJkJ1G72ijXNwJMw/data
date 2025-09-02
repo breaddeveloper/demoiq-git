@@ -1,0 +1,12 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: AzureAISearchSource
+  connectionReference: cr32d_demoKnowledgeAssistant.cr.jsVn-SK7
+  indexName: rag-1756843310389
+  selectFields:
+    - chunk_id
+    - parent_id
+    - chunk
+    - title
+    - text_vector
+  semanticConfigurationName: rag-1756843310389-semantic-configuration

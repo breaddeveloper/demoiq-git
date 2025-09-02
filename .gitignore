@@ -1,0 +1,18 @@
+﻿# Build/output
+out/
+bin/
+obj/
+*.zip
+
+# IDE
+.vscode/
+.vs/
+*.user
+
+# Node/others (just in case)
+node_modules/
+package-lock.json
+
+# OS junk
+Thumbs.db
+.DS_Store

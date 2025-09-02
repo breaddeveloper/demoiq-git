@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr32d_demoKnowledgeAssistant.topic.DemoKnowledgeAssistantAzureAISearch_468VGYJkJ1G72ijXNwJMw">
+  <componenttype>16</componenttype>
+  <description>This knowledge source provides information about a pre-built Vector Index that can be used to improve agent response</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Demo Knowledge Assistant - Azure AI Search</name>
+  <parentbotid>
+    <schemaname>cr32d_demoKnowledgeAssistant</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

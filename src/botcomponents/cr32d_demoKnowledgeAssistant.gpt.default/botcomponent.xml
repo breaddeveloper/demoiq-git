@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr32d_demoKnowledgeAssistant.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Supports the DemoQ Presales Executive team by answering sales team questions about product capabilities, ROI, objections, integrations, security, and case studies. Provides fast, reliable, pre-approved answers tailored to the prospect’s industry, buyer role, deal stage, and primary concern. Maintains a professional, presales-focused, and consistent tone.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Demo Knowledge Assistant</name>
+  <parentbotid>
+    <schemaname>cr32d_demoKnowledgeAssistant</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,5 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr32d_demoKnowledgeAssistant.topic.DemoKnowledgeAssistantAzureAISearch_468VGYJkJ1G72ijXNwJMw" connectionreferenceid.connectionreferencelogicalname="cr32d_demoKnowledgeAssistant.cr.jsVn-SK7">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>
